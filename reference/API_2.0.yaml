@@ -15,6 +15,14 @@ consumes:
 paths:
   '/users/{userId}':
     parameters:
+      - type: string
+        name: userId
+        in: path
+        required: true
+      - type: string
+        name: userId
+        in: path
+        required: true
       - type: integer
         name: userId
         in: path
@@ -98,6 +106,20 @@ paths:
               dateOfBirth: '1985-10-02'
       x-stoplight:
         id: ho7hie1katgqn
+    post:
+      summary: Your POST endpoint
+      tags: []
+      responses: {}
+      operationId: post-users-userId
+      x-stoplight:
+        id: qmzyj4b8d17lf
+    put:
+      summary: Your PUT endpoint
+      tags: []
+      responses: {}
+      operationId: put-users-userId
+      x-stoplight:
+        id: x5ngake8e9brn
   /user:
     post:
       summary: Create New User
