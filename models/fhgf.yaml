@@ -1,0 +1,9 @@
+title: fhgf
+x-stoplight:
+  id: l1ox3jq3v6ppa
+type: object
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: l3snqbqcqt02b
