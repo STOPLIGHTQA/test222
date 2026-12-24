@@ -23,6 +23,10 @@ paths:
         name: userId
         in: path
         required: true
+      - type: string
+        name: userId
+        in: path
+        required: true
       - type: integer
         name: userId
         in: path
@@ -120,6 +124,13 @@ paths:
       operationId: put-users-userId
       x-stoplight:
         id: x5ngake8e9brn
+    delete:
+      summary: Your DELETE endpoint
+      tags: []
+      responses: {}
+      operationId: delete-users-userId
+      x-stoplight:
+        id: 6131trjq7drcv
   /user:
     post:
       summary: Create New User
